@@ -1,6 +1,6 @@
 ## Tudor Duicu
 
-Running [Endpoint7](https://endpoint7.com), a software and AI automation agency in Eindhoven. Companies bring me the processes their teams still do by hand, and I build the systems that take them over: AI workflows, CRM automation, internal tools. Clients include BIG Aluminium, Agriro Fresh and Transilvania 4x4.
+Running [Endpoint7](https://endpoint7.com), a software and AI automation agency in Eindhoven. Companies bring me the processes their teams still do by hand, and I build the systems that take them over: AI workflows, CRM automation, internal tools.
 
 I'm also building [Vetrina](https://vetrina-ai.com), which takes the messy documents behind a window and door project (schedules, drawings, specs, revisions) and turns them into one validated dataset that manufacturers can build from.
 
